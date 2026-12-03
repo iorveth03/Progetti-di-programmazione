@@ -1,3 +1,0 @@
-Ciao, questo è il mio primo progetto che pubblico riguardo la programmazione.
-Continuerò a pubblicarne, andando avanti con lo studio.
-Questo è un semplice programmino che permette all'utente una volta inseriti 2 numeri di poter effettuare una delle 4 operazioni principali.
